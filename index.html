@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Прогноз погоди</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body class="bg-gradient-to-br from-sky-300 to-indigo-400 min-h-screen flex flex-col items-center justify-start p-8 text-gray-800">
+
+    <h1 class="text-4xl font-bold mb-6 text-white drop-shadow-lg">🌤️ Прогноз погоди</h1>
+
+    <div class="flex flex-wrap justify-center gap-4 mb-8">
+      <input id="sityName" type="text" placeholder="Введіть місто..." class="border border-blue-400 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600"/>
+      <button id="search" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg shadow-md transition">Пошук</button>
+      <button id="geo" class="bg-green-600 hover:bg-green-700 text-white px-5 py-2 rounded-lg shadow-md transition">🌍 Моя позиція</button>
+    </div>
+
+    <div id="genetal" class="bg-white bg-opacity-90 rounded-2xl shadow-xl p-6 w-full max-w-md text-center hidden">
+    </div>
+
+    <div id="forecast" class="mt-8 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4 w-full max-w-5xl"></div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
